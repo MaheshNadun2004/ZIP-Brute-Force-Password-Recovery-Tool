@@ -1,5 +1,10 @@
 # 🔐 ZIP UNLOCK – ZIP Password Recovery Tool
 
+
+<p align="center">
+  <img src="Screenshot.jpg" alt="ZIP UNLOCK Screenshot" width="850">
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Version-1.0-green?style=for-the-badge" />
