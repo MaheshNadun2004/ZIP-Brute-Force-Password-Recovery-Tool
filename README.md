@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="Screenshot.jpg" alt="ZIP UNLOCK Screenshot" width="850">
+  <img src="Screenshot.jpg" alt="ZIP UNLOCK Screenshot" width="550">
 </p>
 
 <p align="center">
