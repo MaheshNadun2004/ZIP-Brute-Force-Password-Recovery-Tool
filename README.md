@@ -169,15 +169,6 @@ N = 10^1 + 10^2 + 10^3 + 10^4
 N = 11,110
 \]
 
-## 📂 Project Structure
-
-```text
-ZIP-UNLOCK/
-│
-├── zip_unlock.py
-├── README.md
-└── requirements.txt
-```
 
 ## ⚠️ Limitations
 
