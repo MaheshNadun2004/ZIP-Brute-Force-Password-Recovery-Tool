@@ -1,5 +1,5 @@
-# 🔐 ZIP Brute Force Password Recovery Tool
 
+# 🔐 ZIP Brute Force Password Recovery Tool
 
 <p align="center">
   <img src="Screenshot.jpg" alt="ZIP UNLOCK Screenshot" width="450">
@@ -13,34 +13,58 @@
 </p>
 
 <p align="center">
-  A Python-based command-line tool designed to recover passwords from ZIP archives using an offline brute-force approach.
+  A Python-based cybersecurity project exploring offline brute-force password recovery techniques for encrypted ZIP archives.
 </p>
 
 ---
 
 ## 📌 About the Project
 
-**ZIP UNLOCK** is a Python-based ZIP password recovery tool that uses a brute-force approach to test possible passwords against encrypted ZIP archives.
+**ZIP UNLOCK** is a Python-based cybersecurity project developed to explore ZIP archive password recovery techniques using an offline brute-force approach.
 
-The tool generates password combinations based on user-selected character groups and password length ranges. It then checks each candidate password against the encrypted ZIP archive until a valid password is found or all possible combinations have been tested.
+The project demonstrates how password combinations can be generated and tested against encrypted ZIP archives using Python.
 
-This project was developed to explore Python programming, file handling, ZIP encryption, password recovery techniques, and brute-force algorithms.
+It explores concepts such as:
 
-## ✨ Features
+- Brute-force algorithms
+- ZIP archive encryption
+- Password combination generation
+- File handling and validation
+- Password verification
+- Performance measurement
 
-- 🔐 **Brute-Force Password Recovery** – Tests automatically generated password combinations.
+This project was developed as part of my practical learning journey in Python programming and cybersecurity.
+
+## 🎥 Project Demonstration
+
+I have shared a video demonstration of this project on LinkedIn, showcasing its interface and functionality.
+
+<p align="center">
+  <a href="https://lnkd.in/p/g_hZbJwD">
+    <img src="https://img.shields.io/badge/Watch%20Project%20Demo-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="Watch LinkedIn Demo">
+  </a>
+</p>
+
+**🔗 Watch Video:**  
+https://lnkd.in/p/g_hZbJwD
+
+---
+
+## ✨ Project Features
+
+- 🔐 **Brute-Force Password Recovery** – Explores automated password combination testing.
 - 🔠 **Custom Character Selection** – Supports lowercase letters, uppercase letters, numbers, and symbols.
-- 🔢 **Custom Password Length** – Allows users to specify minimum and maximum password lengths.
-- 📦 **ZIP Archive Validation** – Checks whether the selected file is a valid ZIP archive.
-- ⚡ **Live Progress Display** – Displays attempts, progress percentage, and attempts per second.
-- ⏱️ **Recovery Statistics** – Shows total attempts, elapsed time, and recovery speed.
-- 🔍 **Password Verification** – Verifies the discovered password against encrypted archive entries.
+- 🔢 **Custom Password Length** – Allows minimum and maximum password length configuration.
+- 📦 **ZIP Archive Validation** – Checks ZIP archive validity.
+- ⚡ **Live Progress Display** – Demonstrates progress and recovery statistics.
+- ⏱️ **Recovery Statistics** – Displays attempts, elapsed time, and recovery speed.
+- 🔍 **Password Verification** – Explores verification against encrypted ZIP entries.
 - 🔑 **AES Support** – Supports WinZip AES archives through the optional `pyzipper` library.
-- 💻 **Cross-Platform Support** – Designed for Windows, Linux, and macOS.
-- 🛑 **Interrupt Support** – Allows users to stop the recovery process using `Ctrl + C`.
-- 🎨 **Terminal Interface** – Includes colored terminal output and a custom ASCII banner.
+- 💻 **Cross-Platform Concept** – Explores Python-based terminal application development.
+- 🛑 **Interrupt Support** – Demonstrates process interruption using `Ctrl + C`.
+- 🎨 **Terminal Interface** – Includes terminal-based output and a custom ASCII banner.
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies & Concepts
 
 | Technology | Purpose |
 |---|---|
@@ -49,102 +73,25 @@ This project was developed to explore Python programming, file handling, ZIP enc
 | zipfile | ZIP archive handling |
 | pyzipper | Optional AES-encrypted ZIP support |
 | pathlib | File path handling |
-| subprocess | Terminal launching |
-| time | Execution time and performance measurement |
-
-## ⚙️ Installation
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/ZIP-UNLOCK.git
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
-cd ZIP-UNLOCK
-```
-
-### 3. Install Dependencies
-
-Python 3 is required.
-
-For standard ZIP encryption, the built-in Python `zipfile` module is used.
-
-For AES-encrypted ZIP archive support, install:
-
-```bash
-python -m pip install pyzipper
-```
-
-## 🚀 Usage
-
-### Run the Program
-
-**Windows:**
-
-```bash
-python zip_unlock.py
-```
-
-**Linux / Kali Linux / macOS:**
-
-```bash
-python3 zip_unlock.py
-```
-
-### Step 1 – Select ZIP File
-
-Enter the location of the ZIP archive you want to test.
-
-### Step 2 – Select Character Groups
-
-Choose which character groups may exist in the password:
-
-- Lowercase letters (a-z)
-- Uppercase letters (A-Z)
-- Numbers (0-9)
-- Symbols (!@#$ and other punctuation)
-
-### Step 3 – Set Password Length
-
-Enter the minimum and maximum password lengths.
-
-The tool generates candidate passwords within the selected range.
-
-### Step 4 – Start Password Recovery
-
-Confirm the settings and start the recovery process.
-
-The tool will test possible combinations and display progress in the terminal.
-
-### Step 5 – View Results
-
-If a matching password is found, the program displays:
-
-- Recovered password
-- Total attempts
-- Time taken
-- Attempts per second
-- Number of verified encrypted entries
+| subprocess | Process and terminal operations |
+| time | Execution time measurement |
 
 ## 🧠 How It Works
 
-ZIP UNLOCK follows an offline brute-force password recovery process.
+ZIP UNLOCK explores an offline brute-force password recovery process.
 
-1. The program validates the ZIP archive.
-2. It identifies encrypted files inside the archive.
-3. It builds a character set using the user's selections.
-4. It calculates the total number of possible combinations.
-5. It generates password candidates using Python's `itertools.product()`.
-6. Each candidate is tested against an encrypted ZIP entry.
-7. When a candidate succeeds, the program verifies it against the other encrypted entries.
-8. The results are displayed in the terminal.
+1. Validates the selected ZIP archive.
+2. Identifies encrypted files inside the archive.
+3. Creates a character set based on user selections.
+4. Calculates possible password combinations.
+5. Generates password candidates.
+6. Tests candidates against encrypted ZIP entries.
+7. Verifies a matching password.
+8. Displays the recovery results.
 
 ### Password Combination Calculation
 
-The total number of combinations is calculated using:
+The total number of possible combinations is calculated using:
 
 \[
 N = \sum_{i=m}^{n} C^i
@@ -169,46 +116,51 @@ N = 10^1 + 10^2 + 10^3 + 10^4
 N = 11,110
 \]
 
+## 🎯 Learning Objectives
+
+Through this project, I explored:
+
+- Python programming and code organization.
+- Brute-force algorithms and password generation.
+- ZIP archive structures and encryption handling.
+- File validation and exception handling.
+- Terminal-based application development.
+- Performance measurement and progress tracking.
+- Password verification techniques.
+- Practical cybersecurity concepts.
 
 ## ⚠️ Limitations
 
-- Recovery time increases significantly as password length and character set size increase.
-- Large password combinations may require impractical amounts of processing time.
-- The tool supports password recovery only when the correct password exists within the selected character set and length range.
+- Recovery time increases significantly with password length and character set size.
+- Large password combinations may require impractical processing time.
+- Recovery depends on whether the correct password exists within the selected character set and length range.
 - AES-encrypted ZIP archives require the optional `pyzipper` dependency.
-- The tool does not guarantee successful password recovery.
-- It performs offline brute-force testing rather than online password attacks.
+- Successful password recovery is not guaranteed.
+- This project explores offline password testing, not online password attacks.
 
 ## 🔒 Security & Ethical Use
 
 This project is intended for educational purposes and authorized password recovery.
 
-Use ZIP UNLOCK only with ZIP archives that you own or have explicit permission to test.
+Use these techniques only with ZIP archives that you own or have explicit permission to test.
 
-Do not use this tool to access files belonging to others without authorization.
+Unauthorized access to other people's files is not acceptable.
 
-## 🎯 Learning Objectives
-
-Through this project, I explored:
-
-- Python programming and modular code organization.
-- Brute-force algorithms and password combination generation.
-- ZIP archive structures and encryption handling.
-- File validation and exception handling.
-- Cross-platform terminal operations.
-- Performance measurement and progress tracking.
-- Password verification techniques.
-
-## 👨‍💻 Author
+## 👨‍💻 About the Developer
 
 **Mahesh Nadun**
 
 BICT Undergraduate | Cybersecurity & Ethical Hacking Enthusiast
 
+Interested in Python Development, Cybersecurity, Ethical Hacking, and Information Security.
+
 - GitHub: [@MaheshNadun2004](https://github.com/MaheshNadun2004)
+- LinkedIn: [Watch Project Demonstration](https://lnkd.in/p/g_hZbJwD)
 
 ---
 
 <p align="center">
-  <b>Built with Python 🐍 | Learn • Build • Secure</b>
+  <b>Built with Python 🐍</b>
+  <br>
+  Learn • Build • Secure
 </p>
